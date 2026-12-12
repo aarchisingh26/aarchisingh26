@@ -2,7 +2,7 @@
 <h3 align="left">I'm an aspiring SWE, studying Computer Science @ University of Waterloo. 📚</h3>
 
 🚀 Currently: SWE Intern @ Scotiabank - Global Wealth Management<br />
-💻 Visit my website at [aarchisingh.com]([https://aarchisingh.vercel.app](https://aarchisingh.com))<br />
+💻 Visit my website at [aarchisingh.com](https://aarchisingh.com)<br />
 👩🏻‍💻 All of my projects are available at [https://github.com/aarchisingh26](https://github.com/aarchisingh26)
 
 <br />
